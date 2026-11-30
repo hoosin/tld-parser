@@ -7796,6 +7796,7 @@ var publicSuffixList = map[string]bool{
 	"cdn.prod.atlassian-dev.net": true, // Private suffixes are also considered public for matching purposes
 	"space.fast": true, // Private suffixes are also considered public for matching purposes
 	"view.fast": true, // Private suffixes are also considered public for matching purposes
+	"deed.page": true, // Private suffixes are also considered public for matching purposes
 	"myfritz.link": true, // Private suffixes are also considered public for matching purposes
 	"myfritz.net": true, // Private suffixes are also considered public for matching purposes
 	"ecommerce-shop.pl": true, // Private suffixes are also considered public for matching purposes
@@ -8035,6 +8036,7 @@ var publicSuffixList = map[string]bool{
 	"myhome-server.de": true, // Private suffixes are also considered public for matching purposes
 	"ddnss.org": true, // Private suffixes are also considered public for matching purposes
 	"debian.net": true, // Private suffixes are also considered public for matching purposes
+	"deepdynamic.space": true, // Private suffixes are also considered public for matching purposes
 	"definima.io": true, // Private suffixes are also considered public for matching purposes
 	"definima.net": true, // Private suffixes are also considered public for matching purposes
 	"deno.dev": true, // Private suffixes are also considered public for matching purposes
@@ -8645,6 +8647,7 @@ var publicSuffixList = map[string]bool{
 	"kz.ci": true, // Private suffixes are also considered public for matching purposes
 	"xyz.ci": true, // Private suffixes are also considered public for matching purposes
 	"freemyip.com": true, // Private suffixes are also considered public for matching purposes
+	"freshasite.com": true, // Private suffixes are also considered public for matching purposes
 	"wien.funkfeuer.at": true, // Private suffixes are also considered public for matching purposes
 	"xwx.me": true, // Private suffixes are also considered public for matching purposes
 	"fusebase.site": true, // Private suffixes are also considered public for matching purposes
@@ -9707,6 +9710,8 @@ var publicSuffixList = map[string]bool{
 	"rub.de": true, // Private suffixes are also considered public for matching purposes
 	"ruhr-uni-bochum.de": true, // Private suffixes are also considered public for matching purposes
 	"io.noc.ruhr-uni-bochum.de": true, // Private suffixes are also considered public for matching purposes
+	"runable.site": true, // Private suffixes are also considered public for matching purposes
+	"runable.tech": true, // Private suffixes are also considered public for matching purposes
 	"биз.рус": true, // Private suffixes are also considered public for matching purposes
 	"ком.рус": true, // Private suffixes are also considered public for matching purposes
 	"крым.рус": true, // Private suffixes are also considered public for matching purposes
@@ -11048,6 +11053,7 @@ var privateSuffixList = map[string]bool{
 	"cdn.prod.atlassian-dev.net": true,
 	"space.fast": true,
 	"view.fast": true,
+	"deed.page": true,
 	"myfritz.link": true,
 	"myfritz.net": true,
 	"ecommerce-shop.pl": true,
@@ -11287,6 +11293,7 @@ var privateSuffixList = map[string]bool{
 	"myhome-server.de": true,
 	"ddnss.org": true,
 	"debian.net": true,
+	"deepdynamic.space": true,
 	"definima.io": true,
 	"definima.net": true,
 	"deno.dev": true,
@@ -11897,6 +11904,7 @@ var privateSuffixList = map[string]bool{
 	"kz.ci": true,
 	"xyz.ci": true,
 	"freemyip.com": true,
+	"freshasite.com": true,
 	"wien.funkfeuer.at": true,
 	"xwx.me": true,
 	"fusebase.site": true,
@@ -12959,6 +12967,8 @@ var privateSuffixList = map[string]bool{
 	"rub.de": true,
 	"ruhr-uni-bochum.de": true,
 	"io.noc.ruhr-uni-bochum.de": true,
+	"runable.site": true,
+	"runable.tech": true,
 	"биз.рус": true,
 	"ком.рус": true,
 	"крым.рус": true,
