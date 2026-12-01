@@ -8615,6 +8615,7 @@ var publicSuffixList = map[string]bool{
 	"app.os.fedoraproject.org": true, // Private suffixes are also considered public for matching purposes
 	"app.os.stg.fedoraproject.org": true, // Private suffixes are also considered public for matching purposes
 	"mydobiss.com": true, // Private suffixes are also considered public for matching purposes
+	"ferrite.run": true, // Private suffixes are also considered public for matching purposes
 	"fh-muenster.io": true, // Private suffixes are also considered public for matching purposes
 	"payload.dev": true, // Private suffixes are also considered public for matching purposes
 	"figma.site": true, // Private suffixes are also considered public for matching purposes
@@ -10026,6 +10027,7 @@ var publicSuffixList = map[string]bool{
 	"cust.prod.thingdust.io": true, // Private suffixes are also considered public for matching purposes
 	"cust.testing.thingdust.io": true, // Private suffixes are also considered public for matching purposes
 	"reservd.testing.thingdust.io": true, // Private suffixes are also considered public for matching purposes
+	"threadedstack.dev": true, // Private suffixes are also considered public for matching purposes
 	"tickets.io": true, // Private suffixes are also considered public for matching purposes
 	"t3.storage.dev": true, // Private suffixes are also considered public for matching purposes
 	"t3.storageapi.dev": true, // Private suffixes are also considered public for matching purposes
@@ -11872,6 +11874,7 @@ var privateSuffixList = map[string]bool{
 	"app.os.fedoraproject.org": true,
 	"app.os.stg.fedoraproject.org": true,
 	"mydobiss.com": true,
+	"ferrite.run": true,
 	"fh-muenster.io": true,
 	"payload.dev": true,
 	"figma.site": true,
@@ -13283,6 +13286,7 @@ var privateSuffixList = map[string]bool{
 	"cust.prod.thingdust.io": true,
 	"cust.testing.thingdust.io": true,
 	"reservd.testing.thingdust.io": true,
+	"threadedstack.dev": true,
 	"tickets.io": true,
 	"t3.storage.dev": true,
 	"t3.storageapi.dev": true,
