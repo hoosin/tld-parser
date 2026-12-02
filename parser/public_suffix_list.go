@@ -6943,9 +6943,11 @@ var publicSuffixList = map[string]bool{
 	"cc.ua": true, // Private suffixes are also considered public for matching purposes
 	"inf.ua": true, // Private suffixes are also considered public for matching purposes
 	"ltd.ua": true, // Private suffixes are also considered public for matching purposes
+	"1sol.pk": true, // Private suffixes are also considered public for matching purposes
 	"611.to": true, // Private suffixes are also considered public for matching purposes
 	"a2hosted.com": true, // Private suffixes are also considered public for matching purposes
 	"cpserver.com": true, // Private suffixes are also considered public for matching purposes
+	"abasthan.app": true, // Private suffixes are also considered public for matching purposes
 	"abyme.dev": true, // Private suffixes are also considered public for matching purposes
 	"activetrail.biz": true, // Private suffixes are also considered public for matching purposes
 	"myaddr.dev": true, // Private suffixes are also considered public for matching purposes
@@ -7775,6 +7777,7 @@ var publicSuffixList = map[string]bool{
 	"apps.devs.ai": true, // Private suffixes are also considered public for matching purposes
 	"siiites.com": true, // Private suffixes are also considered public for matching purposes
 	"int.apple": true, // Private suffixes are also considered public for matching purposes
+	"applippli.site": true, // Private suffixes are also considered public for matching purposes
 	"appspacehosted.com": true, // Private suffixes are also considered public for matching purposes
 	"appspaceusercontent.com": true, // Private suffixes are also considered public for matching purposes
 	"appudo.net": true, // Private suffixes are also considered public for matching purposes
@@ -7782,6 +7785,7 @@ var publicSuffixList = map[string]bool{
 	"appwrite.network": true, // Private suffixes are also considered public for matching purposes
 	"on-aptible.com": true, // Private suffixes are also considered public for matching purposes
 	"f5.si": true, // Private suffixes are also considered public for matching purposes
+	"artifen.site": true, // Private suffixes are also considered public for matching purposes
 	"arvanedge.ir": true, // Private suffixes are also considered public for matching purposes
 	"user.aseinet.ne.jp": true, // Private suffixes are also considered public for matching purposes
 	"gv.vc": true, // Private suffixes are also considered public for matching purposes
@@ -7836,6 +7840,7 @@ var publicSuffixList = map[string]bool{
 	"square7.de": true, // Private suffixes are also considered public for matching purposes
 	"bplaced.net": true, // Private suffixes are also considered public for matching purposes
 	"square7.net": true, // Private suffixes are also considered public for matching purposes
+	"brainerce.app": true, // Private suffixes are also considered public for matching purposes
 	"brave.app": true, // Private suffixes are also considered public for matching purposes
 	"brave.dev": true, // Private suffixes are also considered public for matching purposes
 	"brave.io": true, // Private suffixes are also considered public for matching purposes
@@ -8097,6 +8102,8 @@ var publicSuffixList = map[string]bool{
 	"co.scot": true, // Private suffixes are also considered public for matching purposes
 	"me.scot": true, // Private suffixes are also considered public for matching purposes
 	"org.scot": true, // Private suffixes are also considered public for matching purposes
+	"draftbit.dev": true, // Private suffixes are also considered public for matching purposes
+	"draftbit.page": true, // Private suffixes are also considered public for matching purposes
 	"drayddns.com": true, // Private suffixes are also considered public for matching purposes
 	"shoparena.pl": true, // Private suffixes are also considered public for matching purposes
 	"dreamhosters.com": true, // Private suffixes are also considered public for matching purposes
@@ -8104,6 +8111,7 @@ var publicSuffixList = map[string]bool{
 	"duckdns.org": true, // Private suffixes are also considered public for matching purposes
 	"dy.fi": true, // Private suffixes are also considered public for matching purposes
 	"tunk.org": true, // Private suffixes are also considered public for matching purposes
+	"dyn.ninja": true, // Private suffixes are also considered public for matching purposes
 	"dyndns.biz": true, // Private suffixes are also considered public for matching purposes
 	"for-better.biz": true, // Private suffixes are also considered public for matching purposes
 	"for-more.biz": true, // Private suffixes are also considered public for matching purposes
@@ -8431,6 +8439,7 @@ var publicSuffixList = map[string]bool{
 	"rt.ht": true, // Private suffixes are also considered public for matching purposes
 	"elementor.cloud": true, // Private suffixes are also considered public for matching purposes
 	"elementor.cool": true, // Private suffixes are also considered public for matching purposes
+	"elf.site": true, // Private suffixes are also considered public for matching purposes
 	"emergent.cloud": true, // Private suffixes are also considered public for matching purposes
 	"preview.emergentagent.com": true, // Private suffixes are also considered public for matching purposes
 	"emergent.host": true, // Private suffixes are also considered public for matching purposes
@@ -8629,6 +8638,7 @@ var publicSuffixList = map[string]bool{
 	"flutterflow.app": true, // Private suffixes are also considered public for matching purposes
 	"sprites.app": true, // Private suffixes are also considered public for matching purposes
 	"fly.dev": true, // Private suffixes are also considered public for matching purposes
+	"flypod.page": true, // Private suffixes are also considered public for matching purposes
 	"e2b.app": true, // Private suffixes are also considered public for matching purposes
 	"framer.ai": true, // Private suffixes are also considered public for matching purposes
 	"framer.app": true, // Private suffixes are also considered public for matching purposes
@@ -8863,6 +8873,7 @@ var publicSuffixList = map[string]bool{
 	"ravendb.community": true, // Private suffixes are also considered public for matching purposes
 	"development.run": true, // Private suffixes are also considered public for matching purposes
 	"ravendb.run": true, // Private suffixes are also considered public for matching purposes
+	"hidns.cc": true, // Private suffixes are also considered public for matching purposes
 	"hidns.co": true, // Private suffixes are also considered public for matching purposes
 	"hidns.vip": true, // Private suffixes are also considered public for matching purposes
 	"homesklep.pl": true, // Private suffixes are also considered public for matching purposes
@@ -9607,6 +9618,7 @@ var publicSuffixList = map[string]bool{
 	"srv.us": true, // Private suffixes are also considered public for matching purposes
 	"gh.srv.us": true, // Private suffixes are also considered public for matching purposes
 	"gl.srv.us": true, // Private suffixes are also considered public for matching purposes
+	"pdaspace.cz": true, // Private suffixes are also considered public for matching purposes
 	"mypep.link": true, // Private suffixes are also considered public for matching purposes
 	"pplx.app": true, // Private suffixes are also considered public for matching purposes
 	"phronusercontent.com": true, // Private suffixes are also considered public for matching purposes
@@ -9665,6 +9677,8 @@ var publicSuffixList = map[string]bool{
 	"qoto.io": true, // Private suffixes are also considered public for matching purposes
 	"qualifioapp.com": true, // Private suffixes are also considered public for matching purposes
 	"ladesk.com": true, // Private suffixes are also considered public for matching purposes
+	"apps.aos.quanticxusercontent.com": true, // Private suffixes are also considered public for matching purposes
+	"apps.aos.qa.quanticxusercontent.com": true, // Private suffixes are also considered public for matching purposes
 	"qbuser.com": true, // Private suffixes are also considered public for matching purposes
 	"vapor.cloud": true, // Private suffixes are also considered public for matching purposes
 	"vaporcloud.io": true, // Private suffixes are also considered public for matching purposes
@@ -9962,7 +9976,6 @@ var publicSuffixList = map[string]bool{
 	"atl.jelastic.vps-host.net": true, // Private suffixes are also considered public for matching purposes
 	"njs.jelastic.vps-host.net": true, // Private suffixes are also considered public for matching purposes
 	"ric.jelastic.vps-host.net": true, // Private suffixes are also considered public for matching purposes
-	"strw.app": true, // Private suffixes are also considered public for matching purposes
 	"streak-link.com": true, // Private suffixes are also considered public for matching purposes
 	"streaklinks.com": true, // Private suffixes are also considered public for matching purposes
 	"streakusercontent.com": true, // Private suffixes are also considered public for matching purposes
@@ -10068,6 +10081,7 @@ var publicSuffixList = map[string]bool{
 	"hk.org": true, // Private suffixes are also considered public for matching purposes
 	"it.com": true, // Private suffixes are also considered public for matching purposes
 	"umso.co": true, // Private suffixes are also considered public for matching purposes
+	"lifedb.host": true, // Private suffixes are also considered public for matching purposes
 	"uncld.dev": true, // Private suffixes are also considered public for matching purposes
 	"unison-services.cloud": true, // Private suffixes are also considered public for matching purposes
 	"virtual-user.de": true, // Private suffixes are also considered public for matching purposes
@@ -10096,6 +10110,7 @@ var publicSuffixList = map[string]bool{
 	"2038.io": true, // Private suffixes are also considered public for matching purposes
 	"vibekit.page": true, // Private suffixes are also considered public for matching purposes
 	"v-info.info": true, // Private suffixes are also considered public for matching purposes
+	"visordeploy.com": true, // Private suffixes are also considered public for matching purposes
 	"vistablog.ir": true, // Private suffixes are also considered public for matching purposes
 	"deus-canvas.com": true, // Private suffixes are also considered public for matching purposes
 	"vivenushop.com": true, // Private suffixes are also considered public for matching purposes
@@ -10157,6 +10172,8 @@ var publicSuffixList = map[string]bool{
 	"staging.wordsmithmcpcontent.com": true, // Private suffixes are also considered public for matching purposes
 	"wpenginepowered.com": true, // Private suffixes are also considered public for matching purposes
 	"js.wpenginepowered.com": true, // Private suffixes are also considered public for matching purposes
+	"myxclade.com": true, // Private suffixes are also considered public for matching purposes
+	"api.myxclade.com": true, // Private suffixes are also considered public for matching purposes
 	"half.host": true, // Private suffixes are also considered public for matching purposes
 	"xport.free": true, // Private suffixes are also considered public for matching purposes
 	"xport.host": true, // Private suffixes are also considered public for matching purposes
@@ -10185,9 +10202,11 @@ var publicSuffixList = map[string]bool{
 	"basicserver.io": true, // Private suffixes are also considered public for matching purposes
 	"virtualserver.io": true, // Private suffixes are also considered public for matching purposes
 	"enterprisecloud.nu": true, // Private suffixes are also considered public for matching purposes
+	"zite.so": true, // Private suffixes are also considered public for matching purposes
 	"zone.id": true, // Private suffixes are also considered public for matching purposes
 	"nett.to": true, // Private suffixes are also considered public for matching purposes
 	"zabc.net": true, // Private suffixes are also considered public for matching purposes
+	"zzo.kr": true, // Private suffixes are also considered public for matching purposes
 }
 
 var privateSuffixList = map[string]bool{
@@ -10202,9 +10221,11 @@ var privateSuffixList = map[string]bool{
 	"cc.ua": true,
 	"inf.ua": true,
 	"ltd.ua": true,
+	"1sol.pk": true,
 	"611.to": true,
 	"a2hosted.com": true,
 	"cpserver.com": true,
+	"abasthan.app": true,
 	"abyme.dev": true,
 	"activetrail.biz": true,
 	"myaddr.dev": true,
@@ -11034,6 +11055,7 @@ var privateSuffixList = map[string]bool{
 	"apps.devs.ai": true,
 	"siiites.com": true,
 	"int.apple": true,
+	"applippli.site": true,
 	"appspacehosted.com": true,
 	"appspaceusercontent.com": true,
 	"appudo.net": true,
@@ -11041,6 +11063,7 @@ var privateSuffixList = map[string]bool{
 	"appwrite.network": true,
 	"on-aptible.com": true,
 	"f5.si": true,
+	"artifen.site": true,
 	"arvanedge.ir": true,
 	"user.aseinet.ne.jp": true,
 	"gv.vc": true,
@@ -11095,6 +11118,7 @@ var privateSuffixList = map[string]bool{
 	"square7.de": true,
 	"bplaced.net": true,
 	"square7.net": true,
+	"brainerce.app": true,
 	"brave.app": true,
 	"brave.dev": true,
 	"brave.io": true,
@@ -11356,6 +11380,8 @@ var privateSuffixList = map[string]bool{
 	"co.scot": true,
 	"me.scot": true,
 	"org.scot": true,
+	"draftbit.dev": true,
+	"draftbit.page": true,
 	"drayddns.com": true,
 	"shoparena.pl": true,
 	"dreamhosters.com": true,
@@ -11363,6 +11389,7 @@ var privateSuffixList = map[string]bool{
 	"duckdns.org": true,
 	"dy.fi": true,
 	"tunk.org": true,
+	"dyn.ninja": true,
 	"dyndns.biz": true,
 	"for-better.biz": true,
 	"for-more.biz": true,
@@ -11690,6 +11717,7 @@ var privateSuffixList = map[string]bool{
 	"rt.ht": true,
 	"elementor.cloud": true,
 	"elementor.cool": true,
+	"elf.site": true,
 	"emergent.cloud": true,
 	"preview.emergentagent.com": true,
 	"emergent.host": true,
@@ -11888,6 +11916,7 @@ var privateSuffixList = map[string]bool{
 	"flutterflow.app": true,
 	"sprites.app": true,
 	"fly.dev": true,
+	"flypod.page": true,
 	"e2b.app": true,
 	"framer.ai": true,
 	"framer.app": true,
@@ -12122,6 +12151,7 @@ var privateSuffixList = map[string]bool{
 	"ravendb.community": true,
 	"development.run": true,
 	"ravendb.run": true,
+	"hidns.cc": true,
 	"hidns.co": true,
 	"hidns.vip": true,
 	"homesklep.pl": true,
@@ -12866,6 +12896,7 @@ var privateSuffixList = map[string]bool{
 	"srv.us": true,
 	"gh.srv.us": true,
 	"gl.srv.us": true,
+	"pdaspace.cz": true,
 	"mypep.link": true,
 	"pplx.app": true,
 	"phronusercontent.com": true,
@@ -12924,6 +12955,8 @@ var privateSuffixList = map[string]bool{
 	"qoto.io": true,
 	"qualifioapp.com": true,
 	"ladesk.com": true,
+	"apps.aos.quanticxusercontent.com": true,
+	"apps.aos.qa.quanticxusercontent.com": true,
 	"qbuser.com": true,
 	"vapor.cloud": true,
 	"vaporcloud.io": true,
@@ -13221,7 +13254,6 @@ var privateSuffixList = map[string]bool{
 	"atl.jelastic.vps-host.net": true,
 	"njs.jelastic.vps-host.net": true,
 	"ric.jelastic.vps-host.net": true,
-	"strw.app": true,
 	"streak-link.com": true,
 	"streaklinks.com": true,
 	"streakusercontent.com": true,
@@ -13327,6 +13359,7 @@ var privateSuffixList = map[string]bool{
 	"hk.org": true,
 	"it.com": true,
 	"umso.co": true,
+	"lifedb.host": true,
 	"uncld.dev": true,
 	"unison-services.cloud": true,
 	"virtual-user.de": true,
@@ -13355,6 +13388,7 @@ var privateSuffixList = map[string]bool{
 	"2038.io": true,
 	"vibekit.page": true,
 	"v-info.info": true,
+	"visordeploy.com": true,
 	"vistablog.ir": true,
 	"deus-canvas.com": true,
 	"vivenushop.com": true,
@@ -13416,6 +13450,8 @@ var privateSuffixList = map[string]bool{
 	"staging.wordsmithmcpcontent.com": true,
 	"wpenginepowered.com": true,
 	"js.wpenginepowered.com": true,
+	"myxclade.com": true,
+	"api.myxclade.com": true,
 	"half.host": true,
 	"xport.free": true,
 	"xport.host": true,
@@ -13444,7 +13480,9 @@ var privateSuffixList = map[string]bool{
 	"basicserver.io": true,
 	"virtualserver.io": true,
 	"enterprisecloud.nu": true,
+	"zite.so": true,
 	"zone.id": true,
 	"nett.to": true,
 	"zabc.net": true,
+	"zzo.kr": true,
 }
