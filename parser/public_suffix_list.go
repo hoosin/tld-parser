@@ -8660,7 +8660,6 @@ var publicSuffixList = map[string]bool{
 	"freemyip.com": true, // Private suffixes are also considered public for matching purposes
 	"freshasite.com": true, // Private suffixes are also considered public for matching purposes
 	"wien.funkfeuer.at": true, // Private suffixes are also considered public for matching purposes
-	"xwx.me": true, // Private suffixes are also considered public for matching purposes
 	"fusebase.site": true, // Private suffixes are also considered public for matching purposes
 	"daemon.asia": true, // Private suffixes are also considered public for matching purposes
 	"dix.asia": true, // Private suffixes are also considered public for matching purposes
@@ -8863,7 +8862,6 @@ var publicSuffixList = map[string]bool{
 	"heliohost.us": true, // Private suffixes are also considered public for matching purposes
 	"hepforge.org": true, // Private suffixes are also considered public for matching purposes
 	"onhercules.app": true, // Private suffixes are also considered public for matching purposes
-	"hercules-app.com": true, // Private suffixes are also considered public for matching purposes
 	"hercules-dev.com": true, // Private suffixes are also considered public for matching purposes
 	"here.now": true, // Private suffixes are also considered public for matching purposes
 	"herokuapp.com": true, // Private suffixes are also considered public for matching purposes
@@ -9907,6 +9905,7 @@ var publicSuffixList = map[string]bool{
 	"streamlit.app": true, // Private suffixes are also considered public for matching purposes
 	"streamlitapp.com": true, // Private suffixes are also considered public for matching purposes
 	"try-snowplow.com": true, // Private suffixes are also considered public for matching purposes
+	"mysoftr.app": true, // Private suffixes are also considered public for matching purposes
 	"softr.app": true, // Private suffixes are also considered public for matching purposes
 	"mafelo.net": true, // Private suffixes are also considered public for matching purposes
 	"sol.site": true, // Private suffixes are also considered public for matching purposes
@@ -10069,6 +10068,7 @@ var publicSuffixList = map[string]bool{
 	"lima-city.rocks": true, // Private suffixes are also considered public for matching purposes
 	"webspace.rocks": true, // Private suffixes are also considered public for matching purposes
 	"lima.zone": true, // Private suffixes are also considered public for matching purposes
+	"xwx.me": true, // Private suffixes are also considered public for matching purposes
 	"site.transip.me": true, // Private suffixes are also considered public for matching purposes
 	"tunnelmole.net": true, // Private suffixes are also considered public for matching purposes
 	"tuxfamily.org": true, // Private suffixes are also considered public for matching purposes
@@ -11938,7 +11938,6 @@ var privateSuffixList = map[string]bool{
 	"freemyip.com": true,
 	"freshasite.com": true,
 	"wien.funkfeuer.at": true,
-	"xwx.me": true,
 	"fusebase.site": true,
 	"daemon.asia": true,
 	"dix.asia": true,
@@ -12141,7 +12140,6 @@ var privateSuffixList = map[string]bool{
 	"heliohost.us": true,
 	"hepforge.org": true,
 	"onhercules.app": true,
-	"hercules-app.com": true,
 	"hercules-dev.com": true,
 	"here.now": true,
 	"herokuapp.com": true,
@@ -13185,6 +13183,7 @@ var privateSuffixList = map[string]bool{
 	"streamlit.app": true,
 	"streamlitapp.com": true,
 	"try-snowplow.com": true,
+	"mysoftr.app": true,
 	"softr.app": true,
 	"mafelo.net": true,
 	"sol.site": true,
@@ -13347,6 +13346,7 @@ var privateSuffixList = map[string]bool{
 	"lima-city.rocks": true,
 	"webspace.rocks": true,
 	"lima.zone": true,
+	"xwx.me": true,
 	"site.transip.me": true,
 	"tunnelmole.net": true,
 	"tuxfamily.org": true,
