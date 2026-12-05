@@ -7820,6 +7820,7 @@ var publicSuffixList = map[string]bool{
 	"bearblog.dev": true, // Private suffixes are also considered public for matching purposes
 	"bearly.sh": true, // Private suffixes are also considered public for matching purposes
 	"pages.gay": true, // Private suffixes are also considered public for matching purposes
+	"bigscoots-staging.com": true, // Private suffixes are also considered public for matching purposes
 	"bnr.la": true, // Private suffixes are also considered public for matching purposes
 	"bitbucket.io": true, // Private suffixes are also considered public for matching purposes
 	"ship.place": true, // Private suffixes are also considered public for matching purposes
@@ -8070,6 +8071,7 @@ var publicSuffixList = map[string]bool{
 	"dfirma.pl": true, // Private suffixes are also considered public for matching purposes
 	"dkonto.pl": true, // Private suffixes are also considered public for matching purposes
 	"you2.pl": true, // Private suffixes are also considered public for matching purposes
+	"digicompute.dev": true, // Private suffixes are also considered public for matching purposes
 	"ondigitalocean.app": true, // Private suffixes are also considered public for matching purposes
 	"qzz.io": true, // Private suffixes are also considered public for matching purposes
 	"us.kg": true, // Private suffixes are also considered public for matching purposes
@@ -8642,7 +8644,9 @@ var publicSuffixList = map[string]bool{
 	"e2b.app": true, // Private suffixes are also considered public for matching purposes
 	"framer.ai": true, // Private suffixes are also considered public for matching purposes
 	"framer.app": true, // Private suffixes are also considered public for matching purposes
+	"frmr.app": true, // Private suffixes are also considered public for matching purposes
 	"framercanvas.com": true, // Private suffixes are also considered public for matching purposes
+	"framersandbox.com": true, // Private suffixes are also considered public for matching purposes
 	"framer.media": true, // Private suffixes are also considered public for matching purposes
 	"framer.photos": true, // Private suffixes are also considered public for matching purposes
 	"framer.website": true, // Private suffixes are also considered public for matching purposes
@@ -9068,6 +9072,7 @@ var publicSuffixList = map[string]bool{
 	"kaas.gg": true, // Private suffixes are also considered public for matching purposes
 	"khplay.nl": true, // Private suffixes are also considered public for matching purposes
 	"kapsi.fi": true, // Private suffixes are also considered public for matching purposes
+	"kgdrop.com": true, // Private suffixes are also considered public for matching purposes
 	"kdns.fr": true, // Private suffixes are also considered public for matching purposes
 	"ezproxy.kuleuven.be": true, // Private suffixes are also considered public for matching purposes
 	"kuleuven.cloud": true, // Private suffixes are also considered public for matching purposes
@@ -10186,6 +10191,9 @@ var publicSuffixList = map[string]bool{
 	"storage.yandexcloud.net": true, // Private suffixes are also considered public for matching purposes
 	"website.yandexcloud.net": true, // Private suffixes are also considered public for matching purposes
 	"sourcecraft.site": true, // Private suffixes are also considered public for matching purposes
+	"html2site.com": true, // Private suffixes are also considered public for matching purposes
+	"c-om.kr": true, // Private suffixes are also considered public for matching purposes
+	"c-om.us": true, // Private suffixes are also considered public for matching purposes
 	"official.academy": true, // Private suffixes are also considered public for matching purposes
 	"yolasite.com": true, // Private suffixes are also considered public for matching purposes
 	"loc.cc": true, // Private suffixes are also considered public for matching purposes
@@ -11098,6 +11106,7 @@ var privateSuffixList = map[string]bool{
 	"bearblog.dev": true,
 	"bearly.sh": true,
 	"pages.gay": true,
+	"bigscoots-staging.com": true,
 	"bnr.la": true,
 	"bitbucket.io": true,
 	"ship.place": true,
@@ -11348,6 +11357,7 @@ var privateSuffixList = map[string]bool{
 	"dfirma.pl": true,
 	"dkonto.pl": true,
 	"you2.pl": true,
+	"digicompute.dev": true,
 	"ondigitalocean.app": true,
 	"qzz.io": true,
 	"us.kg": true,
@@ -11920,7 +11930,9 @@ var privateSuffixList = map[string]bool{
 	"e2b.app": true,
 	"framer.ai": true,
 	"framer.app": true,
+	"frmr.app": true,
 	"framercanvas.com": true,
+	"framersandbox.com": true,
 	"framer.media": true,
 	"framer.photos": true,
 	"framer.website": true,
@@ -12346,6 +12358,7 @@ var privateSuffixList = map[string]bool{
 	"kaas.gg": true,
 	"khplay.nl": true,
 	"kapsi.fi": true,
+	"kgdrop.com": true,
 	"kdns.fr": true,
 	"ezproxy.kuleuven.be": true,
 	"kuleuven.cloud": true,
@@ -13464,6 +13477,9 @@ var privateSuffixList = map[string]bool{
 	"storage.yandexcloud.net": true,
 	"website.yandexcloud.net": true,
 	"sourcecraft.site": true,
+	"html2site.com": true,
+	"c-om.kr": true,
+	"c-om.us": true,
 	"official.academy": true,
 	"yolasite.com": true,
 	"loc.cc": true,
