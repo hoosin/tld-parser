@@ -8081,8 +8081,11 @@ var publicSuffixList = map[string]bool{
 	"discordsez.com": true, // Private suffixes are also considered public for matching purposes
 	"jozi.biz": true, // Private suffixes are also considered public for matching purposes
 	"ccwu.cc": true, // Private suffixes are also considered public for matching purposes
+	"bot.cd": true, // Private suffixes are also considered public for matching purposes
 	"cc.cd": true, // Private suffixes are also considered public for matching purposes
+	"l.cd": true, // Private suffixes are also considered public for matching purposes
 	"us.ci": true, // Private suffixes are also considered public for matching purposes
+	"bbroot.com": true, // Private suffixes are also considered public for matching purposes
 	"de5.net": true, // Private suffixes are also considered public for matching purposes
 	"dnshome.at": true, // Private suffixes are also considered public for matching purposes
 	"resolve.bar": true, // Private suffixes are also considered public for matching purposes
@@ -11377,8 +11380,11 @@ var privateSuffixList = map[string]bool{
 	"discordsez.com": true,
 	"jozi.biz": true,
 	"ccwu.cc": true,
+	"bot.cd": true,
 	"cc.cd": true,
+	"l.cd": true,
 	"us.ci": true,
+	"bbroot.com": true,
 	"de5.net": true,
 	"dnshome.at": true,
 	"resolve.bar": true,
