@@ -9609,6 +9609,7 @@ var publicSuffixList = map[string]bool{
 	"operaunite.com": true, // Private suffixes are also considered public for matching purposes
 	"tech.orange": true, // Private suffixes are also considered public for matching purposes
 	"can.re": true, // Private suffixes are also considered public for matching purposes
+	"var.re": true, // Private suffixes are also considered public for matching purposes
 	"authgear-staging.com": true, // Private suffixes are also considered public for matching purposes
 	"authgearapps.com": true, // Private suffixes are also considered public for matching purposes
 	"outsystemscloud.com": true, // Private suffixes are also considered public for matching purposes
@@ -12908,6 +12909,7 @@ var privateSuffixList = map[string]bool{
 	"operaunite.com": true,
 	"tech.orange": true,
 	"can.re": true,
+	"var.re": true,
 	"authgear-staging.com": true,
 	"authgearapps.com": true,
 	"outsystemscloud.com": true,
