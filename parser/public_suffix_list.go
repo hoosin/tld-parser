@@ -8449,6 +8449,7 @@ var publicSuffixList = map[string]bool{
 	"twmail.org": true, // Private suffixes are also considered public for matching purposes
 	"mymailer.com.tw": true, // Private suffixes are also considered public for matching purposes
 	"url.tw": true, // Private suffixes are also considered public for matching purposes
+	"ee.cd": true, // Private suffixes are also considered public for matching purposes
 	"ipdisk.co.kr": true, // Private suffixes are also considered public for matching purposes
 	"iptime.org": true, // Private suffixes are also considered public for matching purposes
 	"at.emf.camp": true, // Private suffixes are also considered public for matching purposes
@@ -9590,7 +9591,6 @@ var publicSuffixList = map[string]bool{
 	"dynserv.org": true, // Private suffixes are also considered public for matching purposes
 	"now-dns.org": true, // Private suffixes are also considered public for matching purposes
 	"x443.pw": true, // Private suffixes are also considered public for matching purposes
-	"ntdll.top": true, // Private suffixes are also considered public for matching purposes
 	"freeddns.us": true, // Private suffixes are also considered public for matching purposes
 	"nsupdate.info": true, // Private suffixes are also considered public for matching purposes
 	"nerdpol.ovh": true, // Private suffixes are also considered public for matching purposes
@@ -11788,6 +11788,7 @@ var privateSuffixList = map[string]bool{
 	"twmail.org": true,
 	"mymailer.com.tw": true,
 	"url.tw": true,
+	"ee.cd": true,
 	"ipdisk.co.kr": true,
 	"iptime.org": true,
 	"at.emf.camp": true,
@@ -12929,7 +12930,6 @@ var privateSuffixList = map[string]bool{
 	"dynserv.org": true,
 	"now-dns.org": true,
 	"x443.pw": true,
-	"ntdll.top": true,
 	"freeddns.us": true,
 	"nsupdate.info": true,
 	"nerdpol.ovh": true,
