@@ -10169,7 +10169,6 @@ var publicSuffixList = map[string]bool{
 	"vivenushop.dev": true, // Private suffixes are also considered public for matching purposes
 	"voati.host": true, // Private suffixes are also considered public for matching purposes
 	"voorloper.cloud": true, // Private suffixes are also considered public for matching purposes
-	"wafflecell.com": true, // Private suffixes are also considered public for matching purposes
 	"wal.app": true, // Private suffixes are also considered public for matching purposes
 	"wasmer.app": true, // Private suffixes are also considered public for matching purposes
 	"sm.run": true, // Private suffixes are also considered public for matching purposes
@@ -13511,7 +13510,6 @@ var privateSuffixList = map[string]bool{
 	"vivenushop.dev": true,
 	"voati.host": true,
 	"voorloper.cloud": true,
-	"wafflecell.com": true,
 	"wal.app": true,
 	"wasmer.app": true,
 	"sm.run": true,
