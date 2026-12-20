@@ -8022,6 +8022,7 @@ var publicSuffixList = map[string]bool{
 	"hosting.agentlab.run": true, // Private suffixes are also considered public for matching purposes
 	"ctfd.io": true, // Private suffixes are also considered public for matching purposes
 	"crbts.app": true, // Private suffixes are also considered public for matching purposes
+	"cutveysites.com": true, // Private suffixes are also considered public for matching purposes
 	"cfolks.pl": true, // Private suffixes are also considered public for matching purposes
 	"cyon.link": true, // Private suffixes are also considered public for matching purposes
 	"cyon.site": true, // Private suffixes are also considered public for matching purposes
@@ -9155,6 +9156,8 @@ var publicSuffixList = map[string]bool{
 	"we.bs": true, // Private suffixes are also considered public for matching purposes
 	"filegear-sg.me": true, // Private suffixes are also considered public for matching purposes
 	"ggff.net": true, // Private suffixes are also considered public for matching purposes
+	"liveme.page": true, // Private suffixes are also considered public for matching purposes
+	"localhost.cc": true, // Private suffixes are also considered public for matching purposes
 	"localtonet.com": true, // Private suffixes are also considered public for matching purposes
 	"lodz.pl": true, // Private suffixes are also considered public for matching purposes
 	"pabianice.pl": true, // Private suffixes are also considered public for matching purposes
@@ -9226,6 +9229,7 @@ var publicSuffixList = map[string]bool{
 	"mwcloudnonprod.com": true, // Private suffixes are also considered public for matching purposes
 	"polyspace.com": true, // Private suffixes are also considered public for matching purposes
 	"mayfirst.info": true, // Private suffixes are also considered public for matching purposes
+	"mazeusercontent.co": true, // Private suffixes are also considered public for matching purposes
 	"mcdir.me": true, // Private suffixes are also considered public for matching purposes
 	"mcdir.ru": true, // Private suffixes are also considered public for matching purposes
 	"vps.mcdir.ru": true, // Private suffixes are also considered public for matching purposes
@@ -9627,6 +9631,7 @@ var publicSuffixList = map[string]bool{
 	"simplesite.pl": true, // Private suffixes are also considered public for matching purposes
 	"123paginaweb.pt": true, // Private suffixes are also considered public for matching purposes
 	"123minsida.se": true, // Private suffixes are also considered public for matching purposes
+	"one9x.app": true, // Private suffixes are also considered public for matching purposes
 	"onid.ca": true, // Private suffixes are also considered public for matching purposes
 	"is-a-fullstack.dev": true, // Private suffixes are also considered public for matching purposes
 	"is-cool.dev": true, // Private suffixes are also considered public for matching purposes
@@ -9656,6 +9661,7 @@ var publicSuffixList = map[string]bool{
 	"pgfog.com": true, // Private suffixes are also considered public for matching purposes
 	"gotpantheon.com": true, // Private suffixes are also considered public for matching purposes
 	"pantheonsite.io": true, // Private suffixes are also considered public for matching purposes
+	"path.build": true, // Private suffixes are also considered public for matching purposes
 	"xmit.dev": true, // Private suffixes are also considered public for matching purposes
 	"madethis.site": true, // Private suffixes are also considered public for matching purposes
 	"srv.us": true, // Private suffixes are also considered public for matching purposes
@@ -9675,6 +9681,7 @@ var publicSuffixList = map[string]bool{
 	"us.platform.sh": true, // Private suffixes are also considered public for matching purposes
 	"playcode.site": true, // Private suffixes are also considered public for matching purposes
 	"pley.games": true, // Private suffixes are also considered public for matching purposes
+	"plurabase.app": true, // Private suffixes are also considered public for matching purposes
 	"cans.page": true, // Private suffixes are also considered public for matching purposes
 	"onporter.run": true, // Private suffixes are also considered public for matching purposes
 	"co.bn": true, // Private suffixes are also considered public for matching purposes
@@ -9758,6 +9765,7 @@ var publicSuffixList = map[string]bool{
 	"resindevice.io": true, // Private suffixes are also considered public for matching purposes
 	"devices.resinstaging.io": true, // Private suffixes are also considered public for matching purposes
 	"retool.app": true, // Private suffixes are also considered public for matching purposes
+	"rigaway.app": true, // Private suffixes are also considered public for matching purposes
 	"itcouldbewor.se": true, // Private suffixes are also considered public for matching purposes
 	"aus.basketball": true, // Private suffixes are also considered public for matching purposes
 	"nz.basketball": true, // Private suffixes are also considered public for matching purposes
@@ -10126,6 +10134,7 @@ var publicSuffixList = map[string]bool{
 	"ltd.hk": true, // Private suffixes are also considered public for matching purposes
 	"hk.org": true, // Private suffixes are also considered public for matching purposes
 	"it.com": true, // Private suffixes are also considered public for matching purposes
+	"uk.app": true, // Private suffixes are also considered public for matching purposes
 	"umso.co": true, // Private suffixes are also considered public for matching purposes
 	"lifedb.host": true, // Private suffixes are also considered public for matching purposes
 	"uncld.dev": true, // Private suffixes are also considered public for matching purposes
@@ -11363,6 +11372,7 @@ var privateSuffixList = map[string]bool{
 	"hosting.agentlab.run": true,
 	"ctfd.io": true,
 	"crbts.app": true,
+	"cutveysites.com": true,
 	"cfolks.pl": true,
 	"cyon.link": true,
 	"cyon.site": true,
@@ -12496,6 +12506,8 @@ var privateSuffixList = map[string]bool{
 	"we.bs": true,
 	"filegear-sg.me": true,
 	"ggff.net": true,
+	"liveme.page": true,
+	"localhost.cc": true,
 	"localtonet.com": true,
 	"lodz.pl": true,
 	"pabianice.pl": true,
@@ -12567,6 +12579,7 @@ var privateSuffixList = map[string]bool{
 	"mwcloudnonprod.com": true,
 	"polyspace.com": true,
 	"mayfirst.info": true,
+	"mazeusercontent.co": true,
 	"mcdir.me": true,
 	"mcdir.ru": true,
 	"vps.mcdir.ru": true,
@@ -12968,6 +12981,7 @@ var privateSuffixList = map[string]bool{
 	"simplesite.pl": true,
 	"123paginaweb.pt": true,
 	"123minsida.se": true,
+	"one9x.app": true,
 	"onid.ca": true,
 	"is-a-fullstack.dev": true,
 	"is-cool.dev": true,
@@ -12997,6 +13011,7 @@ var privateSuffixList = map[string]bool{
 	"pgfog.com": true,
 	"gotpantheon.com": true,
 	"pantheonsite.io": true,
+	"path.build": true,
 	"xmit.dev": true,
 	"madethis.site": true,
 	"srv.us": true,
@@ -13016,6 +13031,7 @@ var privateSuffixList = map[string]bool{
 	"us.platform.sh": true,
 	"playcode.site": true,
 	"pley.games": true,
+	"plurabase.app": true,
 	"cans.page": true,
 	"onporter.run": true,
 	"co.bn": true,
@@ -13099,6 +13115,7 @@ var privateSuffixList = map[string]bool{
 	"resindevice.io": true,
 	"devices.resinstaging.io": true,
 	"retool.app": true,
+	"rigaway.app": true,
 	"itcouldbewor.se": true,
 	"aus.basketball": true,
 	"nz.basketball": true,
@@ -13467,6 +13484,7 @@ var privateSuffixList = map[string]bool{
 	"ltd.hk": true,
 	"hk.org": true,
 	"it.com": true,
+	"uk.app": true,
 	"umso.co": true,
 	"lifedb.host": true,
 	"uncld.dev": true,
