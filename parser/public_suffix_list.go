@@ -8019,8 +8019,10 @@ var publicSuffixList = map[string]bool{
 	"feste-ip.net": true, // Private suffixes are also considered public for matching purposes
 	"knx-server.net": true, // Private suffixes are also considered public for matching purposes
 	"static-access.net": true, // Private suffixes are also considered public for matching purposes
+	"merka.space": true, // Private suffixes are also considered public for matching purposes
 	"craft.me": true, // Private suffixes are also considered public for matching purposes
 	"realm.cz": true, // Private suffixes are also considered public for matching purposes
+	"hosting.agentlab.page": true, // Private suffixes are also considered public for matching purposes
 	"hosting.agentlab.run": true, // Private suffixes are also considered public for matching purposes
 	"ctfd.io": true, // Private suffixes are also considered public for matching purposes
 	"crbts.app": true, // Private suffixes are also considered public for matching purposes
@@ -9126,6 +9128,7 @@ var publicSuffixList = map[string]bool{
 	"kiloapps.io": true, // Private suffixes are also considered public for matching purposes
 	"kinghost.net": true, // Private suffixes are also considered public for matching purposes
 	"uni5.net": true, // Private suffixes are also considered public for matching purposes
+	"kleap.io": true, // Private suffixes are also considered public for matching purposes
 	"kliv.site": true, // Private suffixes are also considered public for matching purposes
 	"koobin.events": true, // Private suffixes are also considered public for matching purposes
 	"webthings.io": true, // Private suffixes are also considered public for matching purposes
@@ -9240,6 +9243,7 @@ var publicSuffixList = map[string]bool{
 	"hb.cldmail.ru": true, // Private suffixes are also considered public for matching purposes
 	"mailerpage.io": true, // Private suffixes are also considered public for matching purposes
 	"subscribepage.io": true, // Private suffixes are also considered public for matching purposes
+	"onmajoriso.com": true, // Private suffixes are also considered public for matching purposes
 	"matlab.cloud": true, // Private suffixes are also considered public for matching purposes
 	"modelscape.com": true, // Private suffixes are also considered public for matching purposes
 	"mwcloudnonprod.com": true, // Private suffixes are also considered public for matching purposes
@@ -9253,6 +9257,7 @@ var publicSuffixList = map[string]bool{
 	"mediatech.by": true, // Private suffixes are also considered public for matching purposes
 	"mediatech.dev": true, // Private suffixes are also considered public for matching purposes
 	"hra.health": true, // Private suffixes are also considered public for matching purposes
+	"appmedo.com": true, // Private suffixes are also considered public for matching purposes
 	"medusajs.app": true, // Private suffixes are also considered public for matching purposes
 	"medusajs.site": true, // Private suffixes are also considered public for matching purposes
 	"meetsurge.page": true, // Private suffixes are also considered public for matching purposes
@@ -9660,9 +9665,11 @@ var publicSuffixList = map[string]bool{
 	"opensocial.site": true, // Private suffixes are also considered public for matching purposes
 	"chatgpt.site": true, // Private suffixes are also considered public for matching purposes
 	"opencraft.hosting": true, // Private suffixes are also considered public for matching purposes
+	"co.cv": true, // Private suffixes are also considered public for matching purposes
 	"16-b.it": true, // Private suffixes are also considered public for matching purposes
 	"32-b.it": true, // Private suffixes are also considered public for matching purposes
 	"64-b.it": true, // Private suffixes are also considered public for matching purposes
+	"pride.moe": true, // Private suffixes are also considered public for matching purposes
 	"orsites.com": true, // Private suffixes are also considered public for matching purposes
 	"operaunite.com": true, // Private suffixes are also considered public for matching purposes
 	"tech.orange": true, // Private suffixes are also considered public for matching purposes
@@ -9705,6 +9712,7 @@ var publicSuffixList = map[string]bool{
 	"mock.pstmn.io": true, // Private suffixes are also considered public for matching purposes
 	"httpbin.org": true, // Private suffixes are also considered public for matching purposes
 	"prequalifyme.today": true, // Private suffixes are also considered public for matching purposes
+	"previewship.net": true, // Private suffixes are also considered public for matching purposes
 	"xen.prgmr.com": true, // Private suffixes are also considered public for matching purposes
 	"ec.cc": true, // Private suffixes are also considered public for matching purposes
 	"eu.cc": true, // Private suffixes are also considered public for matching purposes
@@ -9764,6 +9772,7 @@ var publicSuffixList = map[string]bool{
 	"rwx.run": true, // Private suffixes are also considered public for matching purposes
 	"rhcloud.com": true, // Private suffixes are also considered public for matching purposes
 	"instances.spawn.cc": true, // Private suffixes are also considered public for matching purposes
+	"apps.redo.cloud": true, // Private suffixes are also considered public for matching purposes
 	"reliantlabs.dev": true, // Private suffixes are also considered public for matching purposes
 	"sites.reliantlabs.dev": true, // Private suffixes are also considered public for matching purposes
 	"reliantpreview.dev": true, // Private suffixes are also considered public for matching purposes
@@ -9916,7 +9925,6 @@ var publicSuffixList = map[string]bool{
 	"gov.scot": true, // Private suffixes are also considered public for matching purposes
 	"service.gov.scot": true, // Private suffixes are also considered public for matching purposes
 	"mygov.scot": true, // Private suffixes are also considered public for matching purposes
-	"scrysec.com": true, // Private suffixes are also considered public for matching purposes
 	"client.scrypted.io": true, // Private suffixes are also considered public for matching purposes
 	"firewall-gateway.com": true, // Private suffixes are also considered public for matching purposes
 	"firewall-gateway.de": true, // Private suffixes are also considered public for matching purposes
@@ -11387,8 +11395,10 @@ var privateSuffixList = map[string]bool{
 	"feste-ip.net": true,
 	"knx-server.net": true,
 	"static-access.net": true,
+	"merka.space": true,
 	"craft.me": true,
 	"realm.cz": true,
+	"hosting.agentlab.page": true,
 	"hosting.agentlab.run": true,
 	"ctfd.io": true,
 	"crbts.app": true,
@@ -12494,6 +12504,7 @@ var privateSuffixList = map[string]bool{
 	"kiloapps.io": true,
 	"kinghost.net": true,
 	"uni5.net": true,
+	"kleap.io": true,
 	"kliv.site": true,
 	"koobin.events": true,
 	"webthings.io": true,
@@ -12608,6 +12619,7 @@ var privateSuffixList = map[string]bool{
 	"hb.cldmail.ru": true,
 	"mailerpage.io": true,
 	"subscribepage.io": true,
+	"onmajoriso.com": true,
 	"matlab.cloud": true,
 	"modelscape.com": true,
 	"mwcloudnonprod.com": true,
@@ -12621,6 +12633,7 @@ var privateSuffixList = map[string]bool{
 	"mediatech.by": true,
 	"mediatech.dev": true,
 	"hra.health": true,
+	"appmedo.com": true,
 	"medusajs.app": true,
 	"medusajs.site": true,
 	"meetsurge.page": true,
@@ -13028,9 +13041,11 @@ var privateSuffixList = map[string]bool{
 	"opensocial.site": true,
 	"chatgpt.site": true,
 	"opencraft.hosting": true,
+	"co.cv": true,
 	"16-b.it": true,
 	"32-b.it": true,
 	"64-b.it": true,
+	"pride.moe": true,
 	"orsites.com": true,
 	"operaunite.com": true,
 	"tech.orange": true,
@@ -13073,6 +13088,7 @@ var privateSuffixList = map[string]bool{
 	"mock.pstmn.io": true,
 	"httpbin.org": true,
 	"prequalifyme.today": true,
+	"previewship.net": true,
 	"xen.prgmr.com": true,
 	"ec.cc": true,
 	"eu.cc": true,
@@ -13132,6 +13148,7 @@ var privateSuffixList = map[string]bool{
 	"rwx.run": true,
 	"rhcloud.com": true,
 	"instances.spawn.cc": true,
+	"apps.redo.cloud": true,
 	"reliantlabs.dev": true,
 	"sites.reliantlabs.dev": true,
 	"reliantpreview.dev": true,
@@ -13284,7 +13301,6 @@ var privateSuffixList = map[string]bool{
 	"gov.scot": true,
 	"service.gov.scot": true,
 	"mygov.scot": true,
-	"scrysec.com": true,
 	"client.scrypted.io": true,
 	"firewall-gateway.com": true,
 	"firewall-gateway.de": true,
