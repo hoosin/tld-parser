@@ -9704,6 +9704,7 @@ var publicSuffixList = map[string]bool{
 	"playcode.site": true, // Private suffixes are also considered public for matching purposes
 	"pley.games": true, // Private suffixes are also considered public for matching purposes
 	"plurabase.app": true, // Private suffixes are also considered public for matching purposes
+	"poehali.ws": true, // Private suffixes are also considered public for matching purposes
 	"cans.page": true, // Private suffixes are also considered public for matching purposes
 	"onporter.run": true, // Private suffixes are also considered public for matching purposes
 	"co.bn": true, // Private suffixes are also considered public for matching purposes
@@ -13080,6 +13081,7 @@ var privateSuffixList = map[string]bool{
 	"playcode.site": true,
 	"pley.games": true,
 	"plurabase.app": true,
+	"poehali.ws": true,
 	"cans.page": true,
 	"onporter.run": true,
 	"co.bn": true,
